@@ -1,4 +1,5 @@
 
+import os
 import requests
 import numpy as np
 import matplotlib
@@ -24,7 +25,7 @@ ORANGE='#d29922'; PURPLE='#bc8cff'; DIM='#8b949e'; TEAL='#39d353'
 SETTLE    = datetime(2026,3,1,12,0,tzinfo=timezone.utc)
 SAT_START = datetime(2026,2,28,12,0,tzinfo=timezone.utc)
 NOW       = datetime.now(timezone.utc)
-RAPIDAPI_KEY = "89bb677ec2msh57c91a95010511fp1fc22ejsn2b8f013a04ec"
+RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")
 
 print("="*70)
 print("IMCity Refined Analysis v3 — AGGRESSIVE MODE (dead last, go big)")
